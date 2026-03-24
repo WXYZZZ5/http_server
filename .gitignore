@@ -1,0 +1,10 @@
+# 编译生成的文件
+build/
+obj/
+*.o
+http_server
+# IDE 配置（如 VSCode）
+.vscode/
+# 临时文件
+*.swp
+*~
